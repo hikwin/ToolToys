@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆形 -->
+  <circle cx="128" cy="128" r="120" fill="#4CAF50"/>
+  
+  <!-- 工具箱主体 -->
+  <rect x="80" y="110" width="96" height="72" rx="6" ry="6" fill="#37474F"/>
+  
+  <!-- 工具箱盖子 -->
+  <rect x="80" y="98" width="96" height="18" rx="6" ry="6" fill="#546E7A"/>
+  
+  <!-- 工具箱把手 -->
+  <rect x="118" y="92" width="20" height="6" rx="3" ry="3" fill="#78909C"/>
+</svg>
